@@ -2,6 +2,6 @@
 
 ## 📜 컨벤션 문서
 
-- [Code Convention](./code-convention)
-- [Git Commit Message Convention](./git-commit-message-convention)
-- [GitHub Flow Convention](./github-flow-convention)
+- [Code Convention]()
+- [Git Commit Message Convention]()
+- [GitHub Flow Convention]()
