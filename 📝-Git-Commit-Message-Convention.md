@@ -11,7 +11,7 @@
 | ♻️ refactor: | `:recycle:` | 코드 리팩토링 (성능 개선 포함) |
 | 🔧 build: | `:wrench:` | 빌드 파일 수정 |
 | 🔧 chore: | `:wrench:` | 빌드 관련 작업, 패키지 매니저 수정 |
-| 💄 style | `:lipstick:` | 파일/폴더명/변수명 변경 |
+| 💄 style: | `:lipstick:` | 파일/폴더명/변수명 변경 |
 | 🗑️ remove | `:wastebasket:` | 파일/폴더 삭제 |
 
 ### 예시
