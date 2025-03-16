@@ -1,4 +1,7 @@
 # [Home](./Home)
+- **기능 명세**
+  - [✅ Redis가 적용된 기능 ](https://github.com/prgrms-be-devcourse/NBE4-5-2-Team06/wiki/%E2%9C%85-Redis%EA%B0%80-%EC%A0%81%EC%9A%A9%EB%90%9C-%EA%B8%B0%EB%8A%A5%EC%9D%98-Process)
+
 - 📜 **컨벤션 문서**
   - [📘 Code Convention](https://github.com/prgrms-be-devcourse/NBE4-5-2-Team06/wiki/%F0%9F%93%98-Code-Convention)
   - [📝 Git Commit Message Convention](https://github.com/prgrms-be-devcourse/NBE4-5-2-Team06/wiki/%F0%9F%93%9D-Git-Commit-Message-Convention)
